@@ -18,6 +18,6 @@
 | 14 | 12/1 | Presentation |  |  |  |  |
 | 15 | 12/8 | Presentation |  |  |  |  |
 | 16 | 12/15 | Presentation |  |  |  |  |
-| 17 | 12/22 | Evaluation report | Student Projects |  |  |  |
+| 17 | 12/22 | Evaluation report | [Student Projects](../2026/students.llms.md) |  |  |  |
 
 Note: CR: Case Response

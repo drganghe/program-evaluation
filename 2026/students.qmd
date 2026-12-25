@@ -1,6 +1,6 @@
 ---
 title: "Student Stories & Projects"
-subtitle: "Stories about Students and Projects by students"
+subtitle: "Fall 2026"
 toc: false
 page-layout: full
 listing: 
@@ -29,6 +29,7 @@ listing:
 #  grid-columns: 3
 #  image-height: 200px
 #  categories: true
+  page-size: 50
   sort-ui: true
   filter-ui: true
   contents: 
@@ -37,13 +38,12 @@ listing:
     categories: "project"   #only include students with this category
 ---
 
-<!--Please delete or replace with your own clarity-->
 {{< include /files/includes/_msclarity.qmd >}}
 ## Student Stories
 :::{#stories}
 :::
 
-## Student Projects
+## Fall 2026 Student Projects
 :::{#projects}
 :::
 

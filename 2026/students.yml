@@ -1,17 +1,177 @@
+    - path: https://www.bmcc.cuny.edu/news/atbmcc-september-18-2026/
+      image: /images/baruch-college.webp
+      title: "Fareed Safo and BMCC’s Summer Connect Scholars"
+      subtitle: "Borough of Manhattan Community College"
+      description: "BMCC celebrated 84 Summer Connect scholars. Fareed Safo, the program’s coordinator, helped students find support as they began the fall semester."
+      date: "2026-09-18"
+      categories: [story]
+
+    - path: https://aea365.org/blog/arts-culture-and-museums-tig-week-awareness-of-cognitive-biases-in-organizational-and-policy-evaluation-in-the-arts-by-rachael-jenison/
+      image: /images/baruch-college.webp
+      title: "Rachael Jenison on Bias in Arts Evaluation"
+      subtitle: "American Evaluation Association · AEA365"
+      description: "Drawing on her experience running a small theater company and reviewing arts grant reforms, Rachael Jenison explores how assumptions shape evaluation."
+      date: "2023-02-22"
+      categories: [story]
+
     - path: https://marxe.baruch.cuny.edu/homepage/our-community/spotlight-archive/december-2025-student-spotlight/
       image: /files/headshots/Milcah-Slater.png
       title: "December 2025 Student Spotlight: Milcah Slater"
       description: "In this month’s spotlight we spoke with Milcah Slater about her work with unhoused individuals across New York City as a Supervisor for an outreach agency through Manhattan Outreach Consortium and more."
       date: "2025-12-01"
-      categories: [story] 
- 
+      categories: [story]
 
-    - path:    #LinkedIn page
-      image:   # profile picture
-      name: " "
-      project: " "
-#      author: 
-#      subtitle: ""
+    - name: "Adam R."
+      project: "Evaluating the Effectiveness of the Kiribati Adaptation Program"
       semester: "Fall 2026"
-      categories: [project] 
+      categories: [project]
 
+    - name: "Ashley B."
+      project: "The SEEK Program: Is It Worth It?"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Bradley M."
+      project: "Evaluating GCF Project FP046: Solar Finance and Results in Mongolia"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Cheareen J."
+      project: "Evaluation of the Hamilton Heights Residential Containerization Pilot: Did Containerized Trash Reduce Rat Activity Relative to Comparable Manhattan Blocks?"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Chloé P.-L."
+      project: "Assessing Career Readiness: An Evaluation of New York City’s Summer Youth Employment Program"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Danny D. D. & Kuan S."
+      project: "Access to Opportunity: Evaluating NYC’s Summer Youth Employment Program for NYCHA Youth"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Elijah R."
+      project: "America’s Ticket Into the Future: A Performance Evaluation of the High-Speed Ground Transportation (HSGT) Act of 1965"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Erin G.-S."
+      project: "Downtown Revitalization Initiative Program Evaluation: Implementation and Early Outcomes in Westbury, New York"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Erin G."
+      project: "CUNY Start: Academic Readiness, Enrollment and Degree Completion"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Fareed S."
+      project: "Evaluating the Effectiveness of the My Brother’s Keeper (MBK) Summer Connect Program at BMCC"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Fiona J."
+      project: "Simons Foundation Fellows-to-Faculty Award Program"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Inwoo C."
+      project: "PUBSS (Public Underused Buildings Sharing System) Evaluation Report"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Jesenya R."
+      project: "Evaluating the Impact of Deferred Action for Childhood Arrivals (DACA) on the Financial Stability of Undocumented Immigrants in the United States"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Karla V."
+      project: "NYC Open Streets Program: Evaluating Public-Space Access, Pedestrian Safety, Community Engagement, and Equity"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Katherine E."
+      project: "Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Keira S. A."
+      project: "NYCHA Health Corps: Connecting NYCHA Residents to Public Health Opportunities, 2022–2025"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Leonela O. & Sein J. S."
+      project: "Money Matters: An Evaluation Plan of the New York Public Library’s Financial Education Programs"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Maria V."
+      project: "Evaluating the NYC ACS Subsidized Child Care Application Process"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Melia F."
+      project: "Executives on Campus (EOC) Program Evaluation"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Michael P."
+      project: "Evaluation of the Third Avenue Green Wave"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Milcah S."
+      project: "CityFHEPS: Evaluating New York City’s Rental Assistance Voucher Program"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Nicole B."
+      project: "Higher Education Employee Onboarding Program"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Pooja B."
+      project: "An Interim Summative Impact Evaluation of SpEd-ACT"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Rachael J."
+      project: "Evaluation Plan: Reforms to Maryland State Arts Council’s Grants for Organizations Program"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Rose E."
+      project: "Does the Court Order Work? An Impact Evaluation of Assisted Outpatient Treatment under Kendra’s Law"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Samuel G. G."
+      project: "Mandatory Inclusionary Housing in New York City: A Performance Evaluation, 2016–2024"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Sayeed K."
+      project: "An Evaluation Design on ‘Project New Yorker’"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Selena R."
+      project: "Evaluation Plan for ELNOR’s Professional Development Program (PDP)"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Teiman I."
+      project: "Beyond Summer Employment: An Evaluation of the Long-Term Employment and Earnings Outcomes of New York City’s Summer Youth Employment Program"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Tooba A."
+      project: "Evaluation Proposal for Atlas Program"
+      semester: "Fall 2026"
+      categories: [project]
+
+    - name: "Zephyr A., Magdalena P. & Emma R."
+      project: "Evaluation of NYC Local Law 97: Cutting Carbon in New York City’s Largest Buildings — A Performance Evaluation of Local Law 97’s First Compliance Year"
+      semester: "Fall 2026"
+      categories: [project]

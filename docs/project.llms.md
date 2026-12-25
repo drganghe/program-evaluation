@@ -39,5 +39,6 @@ Your evaluation report will be graded by the following criteria:
 
 ## Student projects
 
+- [Fall 2026](2026/students.llms.md)
 - [Spring 2025](2025/students.llms.md)
 - [Spring 2024](2024/students.llms.md)

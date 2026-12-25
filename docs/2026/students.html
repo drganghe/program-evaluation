@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.11">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -37,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5947b73a06bce04bf1d622ae23e1ec5b.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-26d9cc88ab9604001aabd73cb1ea1d8f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-c480cf4401308b30efcc73267cdf14cd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-image','listing-title','listing-subtitle','listing-description','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-image","listing-title","listing-description","listing-date","listing-categories"],
+      searchColumns: ["listing-image","listing-title","listing-subtitle","listing-description","listing-date","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -93,12 +97,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -111,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-name','listing-project','listing-semester',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-image","listing-name","listing-project","listing-semester","listing-categories"],
+      searchColumns: ["listing-name","listing-project","listing-semester","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -121,12 +119,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-8H8JSB1VP7"></script>
 
@@ -139,7 +131,7 @@ gtag('config', 'G-8H8JSB1VP7', { 'anonymize_ip': true});
 </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -170,32 +162,27 @@ window.Quarto = {
 
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Student Stories &amp; Projects – Program Evaluation">
-<meta property="og:description" content="Stories about Students and Projects by students">
-<meta property="og:image" content="https://drganghe.github.io/program-evaluation/files/headshots/Milcah-Slater.png">
+<meta property="og:description" content="Fall 2026">
+<meta property="og:image" content="https://drganghe.github.io/program-evaluation/images/baruch-college.webp">
 <meta property="og:site_name" content="Program Evaluation">
-<meta property="og:image:height" content="300">
-<meta property="og:image:width" content="350">
 <meta name="twitter:title" content="Student Stories &amp; Projects – Program Evaluation">
-<meta name="twitter:description" content="Stories about Students and Projects by students">
-<meta name="twitter:image" content="https://drganghe.github.io/program-evaluation/files/headshots/Milcah-Slater.png">
-<meta name="twitter:image-height" content="300">
-<meta name="twitter:image-width" content="350">
+<meta name="twitter:description" content="Fall 2026">
+<meta name="twitter:image" content="https://drganghe.github.io/program-evaluation/images/baruch-college.webp">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Program Evaluation</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -265,6 +252,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -274,12 +262,12 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Student Stories &amp; Projects</h1>
-<p class="subtitle lead">Stories about Students and Projects by students</p>
+<p class="subtitle lead">Fall 2026</p>
 </div>
 
 
@@ -296,7 +284,6 @@ window.Quarto = {
 </header>
 
 
-<!--Please delete or replace with your own clarity-->
 <!-- 
 https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
 -->
@@ -311,8 +298,32 @@ https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
 <h2 class="anchored" data-anchor-id="student-stories">Student Stories</h2>
 <div id="listing-stories" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="c3Rvcnk=" data-listing-date-sort="1764565200000">
-<a href="https://marxe.baruch.cuny.edu/homepage/our-community/spotlight-archive/december-2025-student-spotlight/" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-categories="c3Rvcnk=" data-listing-date-sort="1789704000000">
+<a href="https://www.bmcc.cuny.edu/news/atbmcc-september-18-2026/" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/baruch-college.webp" class="thumbnail-image card-img" style="height: 200px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Fareed Safo and BMCC’s Summer Connect Scholars
+</h5>
+<div class="card-subtitle listing-subtitle">
+Borough of Manhattan Community College
+</div>
+<div class="card-text listing-description">
+<p>BMCC celebrated 84 Summer Connect scholars. Fareed Safo, the program’s coordinator, helped students find support as they began the fall semester.</p>
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Sep 18, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="c3Rvcnk=" data-listing-date-sort="1764565200000">
+<a href="https://marxe.baruch.cuny.edu/homepage/our-community/spotlight-archive/december-2025-student-spotlight/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../files/headshots/Milcah-Slater.png" class="thumbnail-image card-img" style="height: 200px;">
@@ -321,7 +332,7 @@ https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
 <h5 class="no-anchor card-title listing-title">
 December 2025 Student Spotlight: Milcah Slater
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 <p>In this month’s spotlight we spoke with Milcah Slater about her work with unhoused individuals across New York City as a Supervisor for an outreach agency through Manhattan…</p>
 </div>
 <div class="card-attribution card-text-small end">
@@ -332,12 +343,36 @@ Dec 1, 2025
 </div>
 </div></a>
 </div>
+<div class="g-col-1" data-index="2" data-categories="c3Rvcnk=" data-listing-date-sort="1677042000000">
+<a href="https://aea365.org/blog/arts-culture-and-museums-tig-week-awareness-of-cognitive-biases-in-organizational-and-policy-evaluation-in-the-arts-by-rachael-jenison/" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/baruch-college.webp" class="thumbnail-image card-img" style="height: 200px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Rachael Jenison on Bias in Arts Evaluation
+</h5>
+<div class="card-subtitle listing-subtitle">
+American Evaluation Association · AEA365
+</div>
+<div class="card-text listing-description">
+<p>Drawing on her experience running a small theater company and reviewing arts grant reforms, Rachael Jenison explores how assumptions shape evaluation.</p>
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Feb 22, 2023
+</div>
+</div>
+</div>
+</div></a>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="student-projects" class="level2">
-<h2 class="anchored" data-anchor-id="student-projects">Student Projects</h2>
+<section id="fall-2026-student-projects" class="level2">
+<h2 class="anchored" data-anchor-id="fall-2026-student-projects">Fall 2026 Student Projects</h2>
 <div id="listing-projects" class="quarto-listing quarto-listing-container-table">
 <div class="listing-actions-group">
    <div class="input-group input-group-sm quarto-listing-sort">
@@ -383,10 +418,400 @@ Dec 1, 2025
 
 <tr data-index="0" data-categories="cHJvamVjdA==">
 <td>
-<span class="listing-name"> </span>
+<span class="listing-name">Adam R.</span>
 </td>
 <td>
-<span class="listing-project"> </span>
+<span class="listing-project">Evaluating the Effectiveness of the Kiribati Adaptation Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Ashley B.</span>
+</td>
+<td>
+<span class="listing-project">The SEEK Program: Is It Worth It?</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Bradley M.</span>
+</td>
+<td>
+<span class="listing-project">Evaluating GCF Project FP046: Solar Finance and Results in Mongolia</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Cheareen J.</span>
+</td>
+<td>
+<span class="listing-project">Evaluation of the Hamilton Heights Residential Containerization Pilot: Did Containerized Trash Reduce Rat Activity Relative to Comparable Manhattan Blocks?</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="4" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Chloé P.-L.</span>
+</td>
+<td>
+<span class="listing-project">Assessing Career Readiness: An Evaluation of New York City’s Summer Youth Employment Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="5" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Danny D. D. &amp; Kuan S.</span>
+</td>
+<td>
+<span class="listing-project">Access to Opportunity: Evaluating NYC’s Summer Youth Employment Program for NYCHA Youth</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="6" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Elijah R.</span>
+</td>
+<td>
+<span class="listing-project">America’s Ticket Into the Future: A Performance Evaluation of the High-Speed Ground Transportation (HSGT) Act of 1965</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="7" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Erin G.</span>
+</td>
+<td>
+<span class="listing-project">CUNY Start: Academic Readiness, Enrollment and Degree Completion</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="8" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Erin G.-S.</span>
+</td>
+<td>
+<span class="listing-project">Downtown Revitalization Initiative Program Evaluation: Implementation and Early Outcomes in Westbury, New York</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="9" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Fareed S.</span>
+</td>
+<td>
+<span class="listing-project">Evaluating the Effectiveness of the My Brother’s Keeper (MBK) Summer Connect Program at BMCC</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="10" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Fiona J.</span>
+</td>
+<td>
+<span class="listing-project">Simons Foundation Fellows-to-Faculty Award Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="11" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Inwoo C.</span>
+</td>
+<td>
+<span class="listing-project">PUBSS (Public Underused Buildings Sharing System) Evaluation Report</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="12" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Jesenya R.</span>
+</td>
+<td>
+<span class="listing-project">Evaluating the Impact of Deferred Action for Childhood Arrivals (DACA) on the Financial Stability of Undocumented Immigrants in the United States</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="13" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Karla V.</span>
+</td>
+<td>
+<span class="listing-project">NYC Open Streets Program: Evaluating Public-Space Access, Pedestrian Safety, Community Engagement, and Equity</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="14" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Katherine E.</span>
+</td>
+<td>
+<span class="listing-project">Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="15" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Keira S. A.</span>
+</td>
+<td>
+<span class="listing-project">NYCHA Health Corps: Connecting NYCHA Residents to Public Health Opportunities, 2022–2025</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="16" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Leonela O. &amp; Sein J. S.</span>
+</td>
+<td>
+<span class="listing-project">Money Matters: An Evaluation Plan of the New York Public Library’s Financial Education Programs</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="17" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Maria V.</span>
+</td>
+<td>
+<span class="listing-project">Evaluating the NYC ACS Subsidized Child Care Application Process</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="18" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Melia F.</span>
+</td>
+<td>
+<span class="listing-project">Executives on Campus (EOC) Program Evaluation</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="19" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Michael P.</span>
+</td>
+<td>
+<span class="listing-project">Evaluation of the Third Avenue Green Wave</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="20" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Milcah S.</span>
+</td>
+<td>
+<span class="listing-project">CityFHEPS: Evaluating New York City’s Rental Assistance Voucher Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="21" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Nicole B.</span>
+</td>
+<td>
+<span class="listing-project">Higher Education Employee Onboarding Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="22" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Pooja B.</span>
+</td>
+<td>
+<span class="listing-project">An Interim Summative Impact Evaluation of SpEd-ACT</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="23" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Rachael J.</span>
+</td>
+<td>
+<span class="listing-project">Evaluation Plan: Reforms to Maryland State Arts Council’s Grants for Organizations Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="24" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Rose E.</span>
+</td>
+<td>
+<span class="listing-project">Does the Court Order Work? An Impact Evaluation of Assisted Outpatient Treatment under Kendra’s Law</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="25" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Samuel G. G.</span>
+</td>
+<td>
+<span class="listing-project">Mandatory Inclusionary Housing in New York City: A Performance Evaluation, 2016–2024</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="26" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Sayeed K.</span>
+</td>
+<td>
+<span class="listing-project">An Evaluation Design on ‘Project New Yorker’</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="27" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Selena R.</span>
+</td>
+<td>
+<span class="listing-project">Evaluation Plan for ELNOR’s Professional Development Program (PDP)</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="28" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Teiman I.</span>
+</td>
+<td>
+<span class="listing-project">Beyond Summer Employment: An Evaluation of the Long-Term Employment and Earnings Outcomes of New York City’s Summer Youth Employment Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="29" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Tooba A.</span>
+</td>
+<td>
+<span class="listing-project">Evaluation Proposal for Atlas Program</span>
+</td>
+<td>
+<span class="listing-semester">Fall 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="30" data-categories="cHJvamVjdA==">
+<td>
+<span class="listing-name">Zephyr A., Magdalena P. &amp; Emma R.</span>
+</td>
+<td>
+<span class="listing-project">Evaluation of NYC Local Law 97: Cutting Carbon in New York City’s Largest Buildings — A Performance Evaluation of Local Law 97’s First Compliance Year</span>
 </td>
 <td>
 <span class="listing-semester">Fall 2026</span>
@@ -490,11 +915,30 @@ https://quarto.org/docs/authoring/includes.html
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/drganghe\.github\.io\/program-evaluation");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -508,8 +952,70 @@ https://quarto.org/docs/authoring/includes.html
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -523,6 +1029,7 @@ https://quarto.org/docs/authoring/includes.html
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -685,44 +1192,54 @@ https://quarto.org/docs/authoring/includes.html
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -820,6 +1337,9 @@ https://quarto.org/docs/authoring/includes.html
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
