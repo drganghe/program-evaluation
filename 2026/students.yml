@@ -1,3 +1,11 @@
+
+    - path: https://www.linkedin.com/in/nicole-bailey-041086161
+      image: /files/headshots/Nicole-Bailey.jpeg
+      title: "Nicole A. Bailey"
+      subtitle: "Quantitative Methods for Policy and Equity Analysis"
+#      date: "2025-05-01"
+      categories: [profile] 
+
     - path: https://www.bmcc.cuny.edu/news/atbmcc-september-18-2026/
       image: /images/baruch-college.webp
       title: "Fareed Safo and BMCC’s Summer Connect Scholars"
@@ -92,7 +100,7 @@
       categories: [project]
 
     - name: "Katherine E."
-      project: "Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality"
+      project: "[Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality](https://drive.google.com/file/d/12BRWFoluBylIJBZfkMuGLbmr-2u79eC3/view?usp=sharing)"
       semester: "Fall 2026"
       categories: [project]
 
@@ -127,7 +135,7 @@
       categories: [project]
 
     - name: "Nicole B."
-      project: "Higher Education Employee Onboarding Program"
+      project: "[Higher Education Employee Onboarding Program](https://docs.google.com/document/d/1UDwn0CCWxwuC3IWn9Z-3H3ULSxLn41oO/edit?usp=sharing&ouid=104030608586321347459&rtpof=true&sd=true)"
       semester: "Fall 2026"
       categories: [project]
 

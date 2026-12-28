@@ -32,6 +32,14 @@ Drawing on her experience running a small theater company and reviewing arts gra
 
 Feb 22, 2023
 
+## Student Profiles
+
+![](../files/headshots/Nicole-Bailey.jpeg)
+
+##### Nicole A. Bailey
+
+Quantitative Methods for Policy and Equity Analysis
+
 ## Fall 2026 Student Projects
 
 | Name | Project | Semester |
@@ -50,14 +58,14 @@ Feb 22, 2023
 | Inwoo C. | PUBSS (Public Underused Buildings Sharing System) Evaluation Report | Fall 2026 |
 | Jesenya R. | Evaluating the Impact of Deferred Action for Childhood Arrivals (DACA) on the Financial Stability of Undocumented Immigrants in the United States | Fall 2026 |
 | Karla V. | NYC Open Streets Program: Evaluating Public-Space Access, Pedestrian Safety, Community Engagement, and Equity | Fall 2026 |
-| Katherine E. | Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality | Fall 2026 |
+| Katherine E. | [Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality](https://drive.google.com/file/d/12BRWFoluBylIJBZfkMuGLbmr-2u79eC3/view?usp=sharing) | Fall 2026 |
 | Keira S. A. | NYCHA Health Corps: Connecting NYCHA Residents to Public Health Opportunities, 2022–2025 | Fall 2026 |
 | Leonela O. & Sein J. S. | Money Matters: An Evaluation Plan of the New York Public Library’s Financial Education Programs | Fall 2026 |
 | Maria V. | Evaluating the NYC ACS Subsidized Child Care Application Process | Fall 2026 |
 | Melia F. | Executives on Campus (EOC) Program Evaluation | Fall 2026 |
 | Michael P. | Evaluation of the Third Avenue Green Wave | Fall 2026 |
 | Milcah S. | CityFHEPS: Evaluating New York City’s Rental Assistance Voucher Program | Fall 2026 |
-| Nicole B. | Higher Education Employee Onboarding Program | Fall 2026 |
+| Nicole B. | [Higher Education Employee Onboarding Program](https://docs.google.com/document/d/1UDwn0CCWxwuC3IWn9Z-3H3ULSxLn41oO/edit?usp=sharing&ouid=104030608586321347459&rtpof=true&sd=true) | Fall 2026 |
 | Pooja B. | An Interim Summative Impact Evaluation of SpEd-ACT | Fall 2026 |
 | Rachael J. | Evaluation Plan: Reforms to Maryland State Arts Council’s Grants for Organizations Program | Fall 2026 |
 | Rose E. | Does the Court Order Work? An Impact Evaluation of Assisted Outpatient Treatment under Kendra’s Law | Fall 2026 |

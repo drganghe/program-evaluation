@@ -78,6 +78,28 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-profiles .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-subtitle','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-image","listing-title","listing-subtitle","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-profiles'] = new List('listing-profiles', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-stories .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -371,6 +393,46 @@ Feb 22, 2023
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
+<section id="student-profiles" class="level2">
+<h2 class="anchored" data-anchor-id="student-profiles">Student Profiles</h2>
+<div id="listing-profiles" class="quarto-listing quarto-listing-container-grid">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-profiles-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-profiles'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-title" data-direction="asc">
+        Title
+      </option>
+    </select>
+  </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<div class="list grid quarto-listing-cols-4">
+<div class="g-col-1" data-index="0" data-categories="cHJvZmlsZQ==">
+<a href="https://www.linkedin.com/in/nicole-bailey-041086161" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-center">
+<p class="card-img-top">
+<img loading="lazy" src="../files/headshots/Nicole-Bailey.jpeg" class="thumbnail-image card-img" style="height: 250px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Nicole A. Bailey
+</h5>
+<div class="card-subtitle listing-subtitle">
+Quantitative Methods for Policy and Equity Analysis
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
 <section id="fall-2026-student-projects" class="level2">
 <h2 class="anchored" data-anchor-id="fall-2026-student-projects">Fall 2026 Student Projects</h2>
 <div id="listing-projects" class="quarto-listing quarto-listing-container-table">
@@ -603,7 +665,7 @@ Feb 22, 2023
 <span class="listing-name">Katherine E.</span>
 </td>
 <td>
-<span class="listing-project">Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality</span>
+<span class="listing-project"><a href="https://drive.google.com/file/d/12BRWFoluBylIJBZfkMuGLbmr-2u79eC3/view?usp=sharing">Clearing the Air? An Impact Evaluation of New York City’s Congestion Relief Zone Tolling Program on Air Quality</a></span>
 </td>
 <td>
 <span class="listing-semester">Fall 2026</span>
@@ -694,7 +756,7 @@ Feb 22, 2023
 <span class="listing-name">Nicole B.</span>
 </td>
 <td>
-<span class="listing-project">Higher Education Employee Onboarding Program</span>
+<span class="listing-project"><a href="https://docs.google.com/document/d/1UDwn0CCWxwuC3IWn9Z-3H3ULSxLn41oO/edit?usp=sharing&amp;ouid=104030608586321347459&amp;rtpof=true&amp;sd=true">Higher Education Employee Onboarding Program</a></span>
 </td>
 <td>
 <span class="listing-semester">Fall 2026</span>

@@ -3,7 +3,21 @@ title: "Student Stories & Projects"
 subtitle: "Fall 2026"
 toc: false
 page-layout: full
-listing: 
+listing:
+- id: profiles
+  sort: "name asc"
+  type: grid
+  fields: [title, subtitle, image]
+  grid-item-align: center
+  grid-columns: 4
+  image-height: 250px
+#  categories: true
+  sort-ui: true
+  filter-ui: true
+  contents: 
+    - students.yml
+  include:
+    categories: "profile"   #only include students with this category 
 - id: stories
   sort: "date desc"
   type: grid
@@ -39,8 +53,13 @@ listing:
 ---
 
 {{< include /files/includes/_msclarity.qmd >}}
+
 ## Student Stories
 :::{#stories}
+:::
+
+## Student Profiles
+:::{#profiles}
 :::
 
 ## Fall 2026 Student Projects
